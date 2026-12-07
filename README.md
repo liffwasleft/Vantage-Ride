@@ -1,26 +1,13 @@
-# Vantage · Ride Companion
+# Vantage ride studio
 
-A responsive ride companion web application.
+Open index.html locally or upload the extracted files to the root of a static GitHub Pages or Cloudflare Pages site. No build is needed.
 
-## Run locally
+## Day and night
 
-Open `index.html` in a modern web browser.
+The two views use Jakarta time (WIB). Daytime starts at 06:00 and nighttime starts at 18:00. Each alert belongs to the period in which it starts, even if the signal continues across a boundary. Comparison uses alerts per 10 recorded minutes. The denominator sums valid sampling intervals, splits intervals at the boundary, and excludes logging gaps and time between rides.
 
-## Deploy with GitHub Pages
+The exhibition data includes 27 recorded minutes in daytime and 14 at night. Importing a log starts a separate comparison using only imported readings. Additional imports contribute to the same two periods. Reset to samples clears the imported session.
 
-1. Create a new GitHub repository.
-2. Upload `index.html` and this `README.md` to the repository root.
-3. In the repository, open **Settings → Pages**.
-4. Under **Build and deployment**, choose **Deploy from a branch**.
-5. Select the `main` branch and `/ (root)` folder, then save.
-6. Wait for GitHub Pages to publish the site. The published URL will appear in the Pages settings.
+## Import
 
-## Deploy with Cloudflare Pages
-
-You can also connect this GitHub repository to Cloudflare Pages. Choose the repository and use the following settings:
-
-- Framework preset: **None**
-- Build command: leave blank
-- Build output directory: `/`
-
-The site is a static HTML page and does not require a build step.
+Use one trip per JSON or newline-delimited JSON file, up to 4 MB. See example.json. Epoch timestamps in timestamp_ms are interpreted as Unix milliseconds and converted to WIB. For elapsed times the app asks for the WIB time of the first reading. For an untimed log, choose a period only if you know it covers the entire ride. Untimed readings can contribute alert counts, but disable rate comparisons for that period. Imported readings stay in memory for the current tab.

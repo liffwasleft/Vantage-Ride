@@ -1,0 +1,82 @@
+[
+  {
+    "elapsed_ms": 0,
+    "kecepatan_kmh": 12,
+    "lampu": {
+      "kiri": {
+        "nyala": false,
+        "freq_hz": 0
+      },
+      "kanan": {
+        "nyala": false,
+        "freq_hz": 0
+      },
+      "belakang_memicu_lampu": false
+    },
+    "buzzer": {
+      "nyala": false,
+      "freq_hz": 0,
+      "warning_mode": false
+    }
+  },
+  {
+    "elapsed_ms": 1000,
+    "kecepatan_kmh": 12,
+    "lampu": {
+      "kiri": {
+        "nyala": true,
+        "freq_hz": 2
+      },
+      "kanan": {
+        "nyala": true,
+        "freq_hz": 2
+      },
+      "belakang_memicu_lampu": true
+    },
+    "buzzer": {
+      "nyala": true,
+      "freq_hz": 2,
+      "warning_mode": false
+    }
+  },
+  {
+    "elapsed_ms": 2000,
+    "kecepatan_kmh": 12,
+    "lampu": {
+      "kiri": {
+        "nyala": true,
+        "freq_hz": 2
+      },
+      "kanan": {
+        "nyala": true,
+        "freq_hz": 2
+      },
+      "belakang_memicu_lampu": true
+    },
+    "buzzer": {
+      "nyala": true,
+      "freq_hz": 2,
+      "warning_mode": false
+    }
+  },
+  {
+    "elapsed_ms": 3000,
+    "kecepatan_kmh": 12,
+    "lampu": {
+      "kiri": {
+        "nyala": false,
+        "freq_hz": 0
+      },
+      "kanan": {
+        "nyala": false,
+        "freq_hz": 0
+      },
+      "belakang_memicu_lampu": false
+    },
+    "buzzer": {
+      "nyala": false,
+      "freq_hz": 0,
+      "warning_mode": false
+    }
+  }
+]
